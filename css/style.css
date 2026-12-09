@@ -515,3 +515,13 @@ p { margin: 0 0 1em; }
   .event .btn { grid-column: 1 / -1; justify-content: center; }
   .footer-inner { flex-direction: column; text-align: center; }
 }
+
+/* Strumenti (sezione Chi sono) */
+.instruments { list-style: none; padding: 0; margin: 1.4rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.instruments li {
+  padding: 0.35rem 0.95rem;
+  border: 1px solid rgba(176, 120, 74, 0.45);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--clay-dark);
+}
